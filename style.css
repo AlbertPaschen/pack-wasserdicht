@@ -47,3 +47,4 @@ dt{font-size:clamp(11px,3vw,16px)}dd{margin:0;font-size:clamp(17px,4.9vw,30px);w
 @media(orientation:landscape) and (max-height:520px){#hi2,#hero .low p{margin:-6px 0 10px}}
 #fire.fin::after{content:'';position:absolute;inset:55% 0 0;background:linear-gradient(#0d283000,#0d2830f2 75%)}#fire #end,#fire small{z-index:1}.btn.ghost{background:#0d2830b3}
 .low p,#mission p{text-wrap:balance}
+#bar .st{position:absolute;top:6px;width:20px;margin-left:-10px;fill:var(--cream);overflow:visible}
